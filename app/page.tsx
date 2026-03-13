@@ -1,5 +1,5 @@
-import { MissionSystemMap } from "@/components/mission-system-map"
+import { MissionValueEngine } from "@/components/mission-value-engine"
 
 export default function Page() {
-  return <MissionSystemMap />
+  return <MissionValueEngine />
 }

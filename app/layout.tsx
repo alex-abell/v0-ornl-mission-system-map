@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'ORNL Mission System Map',
-  description: 'How the Lab creates Value — and Where IT Enables It',
+  title: 'The Mission-Driven Value Engine | ORNL',
+  description: 'How Application Development Connects Digital Products to ORNL\'s Mission Outcomes',
   generator: 'v0.app',
   icons: {
     icon: [
